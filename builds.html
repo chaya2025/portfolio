@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>All builds · Chaya Reichman</title>
+<meta name="description" content="Every app, skill, agent and automation Chaya Reichman built, with the problem each one solves.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315181B'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='12' font-weight='700' fill='%23F3F1EC' text-anchor='middle'%3ECR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a catalogue. One header, one filter row, a grid of uniform entries, each with its problem and what it does. */
+:root{
+  --paper:#F3F1EC; --sheet:#FBFAF7; --ink:#15181B; --muted:#5B605E; --faint:#8A8F8C; --line:#DCD7CD;
+  --pine:#1F4E47; --pine-soft:#E2EBE7; --ochre:#A6702C; --slate:#46628A; --clay:#A4573F; --sage:#5F8570; --graphite:#4E5862;
+  --wash-pine:#E4ECE8; --wash-slate:#E4E9F0; --wash-ochre:#F2EADC;
+  --display:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1000px 460px at 90% -10%,var(--wash-slate),transparent 62%),radial-gradient(800px 420px at -5% 0%,var(--wash-pine),transparent 58%),var(--paper);background-repeat:no-repeat;color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--pine);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+@media (min-width:760px){.wrap{padding-left:max(48px,env(safe-area-inset-left,0px));padding-right:max(48px,env(safe-area-inset-right,0px))}}
+.label{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+header.nav{border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.mark{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;text-decoration:none}
+.mark i{width:24px;height:24px;border-radius:5px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-style:normal;font-family:var(--mono);font-size:.64rem}
+.back{font-size:.9rem;color:var(--muted);text-decoration:none}
+.back:hover{color:var(--pine)}
+.head{padding-block:72px 32px;max-width:820px}
+.head h1{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,6vw,4.2rem);line-height:1;letter-spacing:-.035em;margin:14px 0 16px;text-wrap:balance}
+.head p{margin:0;color:var(--muted);font-size:1.05rem;max-width:40em}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chip{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;border-radius:5px;border:1px solid var(--line);background:var(--sheet);color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.chip sup{font-size:.62rem;margin-left:5px;color:var(--faint)}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip[aria-pressed="true"] sup{color:#A9ADB0}
+.index{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;padding-bottom:96px}
+.item{position:relative;background:var(--sheet);border:1px solid var(--line);border-top:3px solid var(--k);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,box-shadow .25s,border-color .25s;animation:fin .35s ease-out both}
+.item:hover{transform:translateY(-3px);border-color:var(--k);box-shadow:0 16px 30px -22px var(--k)}
+@keyframes fin{from{transform:translateY(8px)}}
+.item[data-k=app]{--k:var(--clay)}.item[data-k=skill]{--k:var(--slate)}.item[data-k=agent]{--k:var(--pine)}.item[data-k=automation]{--k:var(--sage)}.item[data-k=hook]{--k:var(--ochre)}.item[data-k=script]{--k:var(--graphite)}
+.kind{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--k)}
+.chip i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--k);margin-right:8px;vertical-align:1px}
+.chip[data-k=all]{--k:var(--ink)}.chip[data-k=app]{--k:var(--clay)}.chip[data-k=skill]{--k:var(--slate)}.chip[data-k=agent]{--k:var(--pine)}.chip[data-k=automation]{--k:var(--sage)}.chip[data-k=hook]{--k:var(--ochre)}.chip[data-k=script]{--k:var(--graphite)}
+.chip[aria-pressed="true"]{background:var(--k);border-color:var(--k);color:#fff}
+.chip[aria-pressed="true"] i{background:#fff}
+.head .label{color:var(--pine)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.item:hover{transform:none}}
+.kind i{font-style:normal;color:var(--faint)}
+.item h2{margin:0;font-family:var(--mono);font-weight:500;font-size:1rem;overflow-wrap:anywhere}
+.item p{margin:0;font-size:.9rem;color:var(--muted);line-height:1.55}
+.item p b{display:block;font-family:var(--mono);font-weight:500;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin-bottom:2px}
+.item p + p{padding-top:10px;border-top:1px solid var(--line)}
+.foot{border-top:1px solid var(--line);padding-block:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--pine)}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="mark" href="index.html"><i>CR</i>Chaya Reichman</a>
+    <a class="back" href="index.html">← Back to portfolio</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="head">
+    <span class="label">The full index</span>
+    <h1>Every build, and the problem behind it.</h1>
+    <p>Apps, skills, agents, automations, hooks and scripts. Each one was built because a task kept coming back or a mistake kept costing time.</p>
+  </section>
+  <div class="filters" role="group" aria-label="Filter by kind" id="filters"></div>
+  <div class="index" id="grid"></div>
+</main>
+<footer class="wrap foot"><span>Chaya Reichman · AI Full Stack Engineer</span><a href="index.html">← Back to portfolio</a></footer>
+
+<script>
+(function(){
+  // [kind, name, problem, what it does]
+  var items=[
+    ["app","BeforeYouGo","Residents without an Israeli ID face scattered, status-dependent requirements, and one missing document means another visit.","Reads the user's real documents and turns the process into a verified, personal path, with a RAG assistant for follow-up questions. Live on AWS."],
+    ["app","Scholar","Study plans spread across notes and lists lose track of what was done and what is next.","A study ledger with tasks, a weekly view, routines, a course tracker and a journal. Live and installable."],
+    ["app","Almanac","Health tracking apps send personal data to servers that don't need it.","A local-first health almanac with seven daily sections and trends. Data stays in the browser, with automatic backup."],
+    ["app","Homebase","Starting the day meant opening five tools to see tasks, schedule and project state.","A dashboard that opens at login and reads the knowledge base live: the day, tasks, a focus timer and project progress."],
+    ["app","The Sibling Tour","A family challenge needed one shared, live scoreboard instead of messages back and forth.","A live shared race between siblings, backed by a shared database."],
+    ["skill","build","New builds drifted without a definition of done, and nobody checked the result before it shipped.","The workflow for anything new: plan, build, review, ship, with a stop for approval between each stage."],
+    ["skill","build-plan","Building before deciding what done means leads to rework.","Turns an idea into one approved plan with a provable definition of done, the parts, and the risks found up front."],
+    ["skill","build-run","Code that looks finished often fails on real input.","Builds toward the plan in a test, run, fix loop until real evidence proves it, and stops after six failed tries."],
+    ["skill","build-review","The builder of a piece is the worst judge of it.","A separate checker proves every item, runs quality and security checks, then quizzes me on what was built."],
+    ["skill","build-ship","Things that work locally break in the place they actually run.","Puts the build where it lives, runs it once for real, secret-checks the commit and saves the decisions."],
+    ["skill","personal-os-starter","People asking how to use AI well had no simple way to set up their own working system.","A shareable starter that sets up a personal AI operating system: memory, a voice, and an agent that explains itself to the new user."],
+    ["skill","apply","Each job application took hours of rewriting, and claims drifted from the facts.","One request builds the full kit: fit score, form answers, cover letter and outreach note, every claim checked against sources."],
+    ["skill","interview-prep","Interview prep was scattered across notes and started too late.","One prep page per interview with the company brief, tailored answers and questions, plus practice with an agent as the interviewer."],
+    ["skill","career-copy","The same wording mistakes kept coming back in every career draft.","Checks every career draft against a written rule set before it is shown, and adds each new correction as a rule."],
+    ["skill","vault-keeper","Decisions and context were lost when a session ended.","Saves anything worth remembering to the knowledge base as it comes up and checks the base for gaps every session."],
+    ["skill","study-pack","Dense technical material is slow to learn from text alone.","Turns a topic or a build into an audio-ready study pack and one clickable explainer page."],
+    ["skill","time-tracker","Planned hours and real hours never matched, and nothing showed the gap.","An honest ledger of hours worked against what was planned, with progress over the week."],
+    ["skill","consolidator","Projects and study material were scattered across folders and tools.","Finds scattered work across the machine and brings what is worth keeping into one organized place."],
+    ["skill","tispace-roadmap","A long roadmap is easy to lose your place in.","Tracks a 125-topic study roadmap: the next topic each morning and three check questions after each one."],
+    ["skill","grill-me","Plans get locked in with assumptions nobody questioned.","Asks a short round of hard, specific questions before a decision is final."],
+    ["skill","routing-table","With many automations, it was unclear what feeds into what.","One map of what each automation does and where its output goes."],
+    ["agent","upgrade-scout","New tools appear every week and checking them by hand doesn't scale.","Reads what changed in the field and proposes up to three upgrades, each waiting for approval."],
+    ["agent","upgrade-builder","Approved upgrades sat unbuilt.","Builds an approved upgrade on its own, tests it and reports how to use it and how to undo it."],
+    ["agent","proof-of-work","Saying something is finished is not the same as finishing it.","Checks every 'I finished X' against real evidence in the files before it counts."],
+    ["automation","whatsapp-brief","The day started without a clear top priority.","Sends the top three for today as one WhatsApp message every morning."],
+    ["automation","morning-brief","Email, calendar and open tasks took too long to piece together each morning.","A three-minute brief of what matters today from email, calendar and what's on deck."],
+    ["automation","week-ahead","Each week started without a view of what was coming.","A Sunday preview of the week, plus new job listings that match the target role."],
+    ["automation","weekly-upgrades","Upgrade ideas only helped if someone ran the scout regularly.","Runs the scout twice a week and hands approved ideas to the builder."],
+    ["automation","weekly-review","Progress was invisible without a weekly look back.","A Friday email of what was studied, built and finished that week."],
+    ["automation","posts","Writing posts regularly competed with building time.","Drafts a LinkedIn post in my own style with an image every Tuesday."],
+    ["automation","daily-backup","One lost laptop would have meant losing the whole system.","Commits and pushes the whole system to a private repository every morning."],
+    ["hook","session-start","Every session started without memory of what came before.","Loads memory, today's priorities and any missed runs before every session."],
+    ["hook","paste-guard","A key pasted into a chat by mistake is a leak.","Stops any message holding an API key or token before it is sent."],
+    ["script","housecheck.py","A growing knowledge base collects empty and orphan pages.","Scans the knowledge base for empty, orphan and junk pages."],
+    ["script","stack_words.py","Tech terms learned along the way were easy to forget.","Rebuilds a glossary page of every tech term learned."],
+    ["script","check_copy.py","Rule checks by eye miss things.","Lints a career draft against the written rules and lists every number that needs a source."],
+    ["script","timelog.py","Logging time by hand was skipped.","Reads and writes the time log and fills in session time automatically."],
+    ["script","roadmap.py","The roadmap page went stale after each finished topic.","Rebuilds the study roadmap page and marks topics done."],
+    ["script","pack.py","Study sources can accidentally include private files.","Bundles study sources and skips anything private or secret."],
+    ["script","consolidate.py","Moving project folders by hand broke links.","Finds scattered project folders and moves them safely."],
+    ["script","send-whatsapp.ps1","The morning message needed a reliable sender.","Sends the morning WhatsApp message from the scheduled job."]
+  ];
+  var kinds=[["all","All"],["app","Apps"],["skill","Skills"],["agent","Agents"],["automation","Automations"],["hook","Hooks"],["script","Scripts"]];
+  var grid=document.getElementById('grid'), filters=document.getElementById('filters');
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function render(k){
+    var html='',n=0;
+    items.forEach(function(it,i){ if(k!=='all'&&it[0]!==k) return;
+      html+='<article class="item" data-k="'+it[0]+'" style="animation-delay:'+(Math.min(n++,18)*22)+'ms"><div class="kind">'+it[0]+'<i>'+String(i+1).padStart(2,'0')+'</i></div><h2>'+esc(it[1])+'</h2><p><b>Problem</b>'+esc(it[2])+'</p><p><b>What it does</b>'+esc(it[3])+'</p></article>';
+    });
+    grid.innerHTML=html;
+  }
+  kinds.forEach(function(k){
+    var c=k[0]==='all'?items.length:items.filter(function(i){return i[0]===k[0]}).length;
+    var b=document.createElement('button'); b.className='chip'; b.type='button'; b.id='f-'+k[0]; b.setAttribute('data-k',k[0]);
+    b.setAttribute('aria-pressed',k[0]==='all'?'true':'false'); b.innerHTML='<i></i>'+k[1]+'<sup>'+c+'</sup>';
+    b.addEventListener('click',function(){ filters.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed','false')}); b.setAttribute('aria-pressed','true'); render(k[0]); });
+    filters.appendChild(b);
+  });
+  render('all');
+})();
+</script>
+</body>
+</html>
