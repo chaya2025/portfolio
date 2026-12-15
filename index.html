@@ -269,10 +269,10 @@ svg .nd{stroke:none}
 .card .meta a{color:var(--c)}
 .card .ph{background:var(--wash-slate);color:var(--slate)}
 .part:nth-child(7){--c:var(--pine)}.part:nth-child(8){--c:var(--ochre)}
-.sec-head.others{padding-top:64px}
-.small.two{grid-template-columns:repeat(2,1fr);margin-bottom:20px}
-.small.two .card:nth-child(1){--c:var(--pine)}.small.two .card:nth-child(2){--c:var(--ochre)}
-@media (max-width:600px){.small.two{grid-template-columns:1fr}}
+
+
+
+@media (max-width:600px){}
 #background{padding-bottom:72px}
 .principles.bg{margin-top:8px}
 .all{background:var(--sheet)}
@@ -422,7 +422,7 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
         <div class="res"><b>Live</b><span>on AWS, deployed on every push</span></div>
       </div>
       <div class="stack" aria-label="Stack">
-        <span>TypeScript</span><span>React</span><span>Node.js</span><span>Fastify</span><span>Python</span><span>FastAPI</span><span>AWS Lambda</span><span>API Gateway</span><span>S3</span><span>Supabase</span><span>Postgres</span><span>pgvector</span><span>Zod</span><span>Docker</span><span>GitHub Actions</span>
+        <span>TypeScript</span><span>React</span><span>Node.js</span><span>Fastify</span><span>Python</span><span>FastAPI</span><span>AWS Lambda</span><span>API Gateway</span><span>S3</span><span>Supabase</span><span>Postgres</span><span>pgvector</span><span>Zod</span><span>Docker</span><span>GitHub Actions</span><span>n8n</span>
       </div>
     </div>
   </section>
@@ -445,7 +445,7 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
         <div class="part"><span class="label">Guardrails</span><h3>Secrets stay out</h3><p>A hook stops any message holding a key or token before it is sent, and every commit gets a secret check.</p></div>
         <div class="part"><span class="label">Learning</span><h3>Error log</h3><p>Every failure is logged with its cause and fix, so a known wrong approach is never retried.</p></div>
         <div class="part"><span class="label">Agent team · Cloud</span><h3>BeforeYouGo team</h3><p>A lead agent and six specialists for design, security, bug fixes, tests, ideas and features. They share one rule file and every product decision, work only through pull requests, and I decide what gets merged.</p></div>
-        <div class="part"><span class="label">Workflow · n8n</span><h3>Welcome email</h3><p>When a new BeforeYouGo user confirms their email, the database calls an n8n workflow that sends a welcome email. The webhook checks a secret, and only the email address leaves the database.</p></div>
+        <div class="part"><span class="label">Skill · Shared</span><h3>Personal OS Starter</h3><p>A skill I built for other people who want their own AI system. One run sets up a personal agent with its own memory and voice, in Hebrew by default. An independent checker tested it on fresh setups.</p></div>
       </div>
       <section class="board" aria-label="Live schedule of the scheduled jobs">
         <div class="board-head">
@@ -598,22 +598,6 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
         <div class="ph">Local app</div>
         <div class="bd"><h3>Homebase</h3><p>A dashboard that opens at login: the day, tasks, a focus timer and project progress, read live from the knowledge base.</p>
         <div class="meta"><span>Local server · localhost only</span><span>Private</span></div></div>
-      </article>
-    </div>
-    <div class="sec-head others">
-      <span class="label">Built for other people</span>
-      <div><h2>For other people to use.</h2></div>
-    </div>
-    <div class="rv small two">
-      <article class="card">
-        <div class="ph">Setup kit</div>
-        <div class="bd"><h3>Personal OS Starter</h3><p>A kit for people who want their own AI system. One run sets up a personal agent with its own memory and voice, which it loads at the start of every session. Hebrew by default. An independent checker tested it on fresh setups before it shipped.</p>
-        <div class="meta"><span>Claude Code skill</span><span>Ready-to-use folder</span></div></div>
-      </article>
-      <article class="card">
-        <div class="ph">Shared app</div>
-        <div class="bd"><h3>The Sibling Tour</h3><p>A live race for my siblings: one shared scoreboard instead of messages back and forth. Each person can change only their own row, checked against the database rules.</p>
-        <div class="meta"><span>Shared database</span><span>Private</span></div></div>
       </article>
     </div>
     <a class="all" href="builds.html">
