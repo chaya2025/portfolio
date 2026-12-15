@@ -268,6 +268,13 @@ svg .nd{stroke:none}
 .card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 18px 34px -24px var(--c)}
 .card .meta a{color:var(--c)}
 .card .ph{background:var(--wash-slate);color:var(--slate)}
+.part:nth-child(7){--c:var(--pine)}.part:nth-child(8){--c:var(--ochre)}
+
+
+
+@media (max-width:600px){}
+#background{padding-bottom:72px}
+.principles.bg{margin-top:8px}
 .all{background:var(--sheet)}
 .nav ul a{position:relative;padding-block:4px}
 .nav ul a[aria-current="true"]{color:var(--ink)}
@@ -301,6 +308,7 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
     <h1>Chaya Reichman</h1>
     <p class="role">I find technology solutions to real problems.</p>
     <p class="lede">I build products end to end: product thinking, frontend, backend and cloud, with the AI layer built in. From understanding the need to a live system people use.</p>
+    <p class="lede">My own AI system is trained to work my way. Every mistake becomes a rule so it doesn't repeat, and the system saves me more time the longer it runs. <a href="#trained">See the loop →</a></p>
     <div class="cta">
       <a class="btn solid" href="#work">Read the case study</a>
       <a class="btn" href="#contact">Contact</a>
@@ -311,8 +319,8 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
     <a class="cap" href="#architecture"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4-8 4-8-4z"/><path d="M4 12l8 4 8-4"/><path d="M4 17l8 4 8-4"/></svg></i><h3>Full stack and cloud</h3><p>React frontend, Node and Python services, serverless on AWS, Postgres with row-level security.</p><span>See the architecture →</span></a>
     <a class="cap" href="#decisions"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M8 21h8M9 10h6M9 13h4"/></svg></i><h3>LLM integration</h3><p>Document reading through a fixed tool schema, with every model answer validated on the server.</p><span>See the decisions →</span></a>
     <a class="cap" href="#rag"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5M8.5 10.5h4"/></svg></i><h3>RAG</h3><p>A live assistant that searches a vector index, answers with sources and refuses what it cannot promise.</p><span>See Ask your case →</span></a>
-    <a class="cap" href="#platform"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="12" cy="17" r="3"/><path d="M9 9l2 5M15 9l-2 5M10 7h4"/></svg></i><h3>AI agents</h3><p>A scout and builder pair behind a human approval, a checker that reviews every build, an agent that verifies claims.</p><span>See the platform →</span></a>
-    <a class="cap" href="#platform"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></i><h3>Workflows and automations</h3><p>Seven scheduled jobs run briefings, reviews, backups and posts on their own, every week.</p><span>See the schedule →</span></a>
+    <a class="cap" href="#platform"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="12" cy="17" r="3"/><path d="M9 9l2 5M15 9l-2 5M10 7h4"/></svg></i><h3>AI agents</h3><p>A cloud agent team that works on BeforeYouGo through pull requests, a scout and builder pair behind my approval, and a checker that reviews every build.</p><span>See the platform →</span></a>
+    <a class="cap" href="#platform"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></i><h3>Workflows and automations</h3><p>Scheduled jobs run briefings, reviews, backups and posts on their own, every week.</p><span>See the schedule →</span></a>
     <a class="cap" href="builds.html"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5 5L4 17l3 3 5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></i><h3>Skills and tooling</h3><p>Reusable skills for planning, reviewing, applying and studying, each one built for a recurring task.</p><span>See all builds →</span></a>
   </nav></div>
 
@@ -410,11 +418,11 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
         <div class="res"><b>97%+</b><span>infrastructure cost cut by going serverless</span></div>
         <div class="res"><b>611</b><span>automated tests on every push</span></div>
         <div class="res"><b>15</b><span>visa types, three rule categories</span></div>
-        <div class="res"><b>232</b><span>logged decisions, each with its reason</span></div>
+        <div class="res"><b>242</b><span>logged decisions, each with its reason</span></div>
         <div class="res"><b>Live</b><span>on AWS, deployed on every push</span></div>
       </div>
       <div class="stack" aria-label="Stack">
-        <span>TypeScript</span><span>React</span><span>Node.js</span><span>Fastify</span><span>Python</span><span>FastAPI</span><span>AWS Lambda</span><span>API Gateway</span><span>S3</span><span>Supabase</span><span>Postgres</span><span>pgvector</span><span>Zod</span><span>Docker</span><span>GitHub Actions</span>
+        <span>TypeScript</span><span>React</span><span>Node.js</span><span>Fastify</span><span>Python</span><span>FastAPI</span><span>AWS Lambda</span><span>API Gateway</span><span>S3</span><span>Supabase</span><span>Postgres</span><span>pgvector</span><span>Zod</span><span>Docker</span><span>GitHub Actions</span><span>n8n</span>
       </div>
     </div>
   </section>
@@ -430,12 +438,14 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
     </div>
     <div class="rv platform">
       <div class="parts">
-        <div class="part"><span class="label">Workflows</span><h3>Scheduled jobs</h3><p>Seven jobs run on their own: a morning brief, a WhatsApp summary, the week ahead, a weekly review, posts, upgrades and a daily backup.</p></div>
+        <div class="part"><span class="label">Workflows</span><h3>Scheduled jobs</h3><p>Jobs run on their own: a morning brief, a WhatsApp summary, the week ahead, a weekly review, posts, upgrades and a daily backup.</p></div>
         <div class="part"><span class="label">Agent pair</span><h3>Scout and builder</h3><p>A scout proposes upgrades twice a week. Nothing is built until I approve. Then a builder makes it, tests it and reports how to undo it.</p></div>
         <div class="part"><span class="label">Agent</span><h3>Checker</h3><p>A separate agent, never the one that built it, proves every build and runs security checks. It failed Homebase's first review on XSS, CSRF and host checks; all three were fixed.</p></div>
         <div class="part"><span class="label">Agent</span><h3>Proof of work</h3><p>When I report something finished, it looks for real evidence in the files before it counts.</p></div>
         <div class="part"><span class="label">Guardrails</span><h3>Secrets stay out</h3><p>A hook stops any message holding a key or token before it is sent, and every commit gets a secret check.</p></div>
         <div class="part"><span class="label">Learning</span><h3>Error log</h3><p>Every failure is logged with its cause and fix, so a known wrong approach is never retried.</p></div>
+        <div class="part"><span class="label">Agent team · Cloud</span><h3>BeforeYouGo team</h3><p>A lead agent and six specialists for design, security, bug fixes, tests, ideas and features. They share one rule file and every product decision, work only through pull requests, and I decide what gets merged.</p></div>
+        <div class="part"><span class="label">Skill · Shared</span><h3>Personal OS Starter</h3><p>A skill I built for other people who want their own AI system. One run sets up a personal agent with its own memory and voice, in Hebrew by default. An independent checker tested it on fresh setups.</p></div>
       </div>
       <section class="board" aria-label="Live schedule of the scheduled jobs">
         <div class="board-head">
@@ -454,12 +464,13 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
       <article class="dcard">
         <span class="label">Self-correction</span>
         <h3>Trained to work my way.</h3>
-        <p>The agent acts only inside my rules, and the rules grow with every correction.</p>
+        <p>The system acts only inside my rules, and the rules grow with every correction. That is how it learns to work my way and keeps getting better.</p>
         <ul>
           <li>Every correction becomes a numbered standing rule: <strong>39</strong> for career writing alone.</li>
-          <li>Every decision is saved with its reason: <strong>232</strong> on BeforeYouGo.</li>
+          <li>Every decision is saved with its reason: <strong>242</strong> on BeforeYouGo.</li>
           <li>A failed tool call is checked against the error log first. A known fix is applied; a new failure is logged with its fix, so a wrong approach is never retried.</li>
-          <li>Every build reads a shared lessons file first: <strong>22</strong> lessons so far.</li>
+          <li>A task that keeps coming back gets a skill first. It becomes an agent only when it needs one.</li>
+          <li>Every build reads a shared lessons file first: <strong>26</strong> lessons so far.</li>
         </ul>
         <div class="mini">
             <svg viewBox="0 0 420 250" role="img" aria-labelledby="loop-t">
@@ -481,7 +492,7 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
       <article class="dcard" id="memory">
         <span class="label">Memory · Obsidian</span>
         <h3>One connected memory.</h3>
-        <p>An Obsidian knowledge base of <strong>439</strong> linked pages: projects, people, decisions, meetings and research, joined by wiki links. It is read before every session.</p>
+        <p>An Obsidian knowledge base of <strong>491</strong> linked pages: projects, people, decisions, meetings and research, joined by wiki links. It is read before every session.</p>
         <p>Every automation writes back into it after it runs, so a meeting, the project it was about and the people in it end up linked to each other, and the next session starts from all of it.</p>
         <div class="mini">
             <svg viewBox="0 0 400 260" role="img" aria-labelledby="mem-t">
@@ -560,7 +571,7 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
       <div class="step"><div class="num">04 · SHIP</div><h3>Ship</h3><p>It runs once for real where it lives. Then a secret check, a commit, and the decisions saved.</p></div>
     </div>
     <div class="principles">
-      <div class="pr"><h4>Every decision has a reason on record.</h4><p>232 numbered decisions on BeforeYouGo, so nothing gets argued twice.</p></div>
+      <div class="pr"><h4>Every decision has a reason on record.</h4><p>242 numbered decisions on BeforeYouGo, so nothing gets argued twice.</p></div>
       <div class="pr"><h4>Proof over claims.</h4><p>Done means test output, a live link or the running thing, never "it should work".</p></div>
       <div class="pr"><h4>Corrections become rules.</h4><p>Every correction turns into a standing rule the system checks next time.</p></div>
     </div>
@@ -593,6 +604,19 @@ svg .fl{fill:var(--mint)} svg .fl-o{fill:#DDB27A} svg .fl-s{fill:#A9BBD9}
       <div><h3>See all builds</h3><p>Every app, skill, agent and automation, with the problem each one solves.</p></div>
       <span>Open the index →</span>
     </a>
+  </section>
+
+  <!-- Background -->
+  <section class="wrap" id="background">
+    <div class="sec-head">
+      <span class="label">Background</span>
+      <div><h2>Security background.</h2><p>I tested web applications for security holes before I built my own.</p></div>
+    </div>
+    <div class="principles bg">
+      <div class="pr"><h4>Penetration Testing Intern, Tel-Arm</h4><p>Web application security testing on live client systems as part of the testing team, to OWASP Top 10.</p></div>
+      <div class="pr"><h4>Cyber Security and Infrastructure, Cyberwise</h4><p>400 hours: networking, Linux, Windows Server, Active Directory, PowerShell, Python and application security.</p></div>
+      <div class="pr"><h4>Security in what I build</h4><p>Access control lessons from testing became row-level security in BeforeYouGo, and every uploaded document is treated as untrusted input.</p></div>
+    </div>
   </section>
 
   <section class="contact" id="contact">

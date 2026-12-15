@@ -91,14 +91,14 @@ header.nav{border-bottom:1px solid var(--line)}
     ["app","BeforeYouGo","Residents without an Israeli ID face scattered, status-dependent requirements, and one missing document means another visit.","Reads the user's real documents and turns the process into a verified, personal path, with a RAG assistant for follow-up questions. Live on AWS."],
     ["app","Scholar","Study plans spread across notes and lists lose track of what was done and what is next.","A study ledger with tasks, a weekly view, routines, a course tracker and a journal. Live and installable."],
     ["app","Almanac","Health tracking apps send personal data to servers that don't need it.","A local-first health almanac with seven daily sections and trends. Data stays in the browser, with automatic backup."],
-    ["app","Homebase","Starting the day meant opening five tools to see tasks, schedule and project state.","A dashboard that opens at login and reads the knowledge base live: the day, tasks, a focus timer and project progress."],
+    ["app","Homebase","Starting the day meant opening five tools to see tasks, schedule and project state.","A dashboard that opens at login and reads the knowledge base live: the day, tasks, a focus timer, project progress and the status of every agent."],
     ["app","The Sibling Tour","A family challenge needed one shared, live scoreboard instead of messages back and forth.","A live shared race between siblings, backed by a shared database."],
     ["skill","build","New builds drifted without a definition of done, and nobody checked the result before it shipped.","The workflow for anything new: plan, build, review, ship, with a stop for approval between each stage."],
     ["skill","build-plan","Building before deciding what done means leads to rework.","Turns an idea into one approved plan with a provable definition of done, the parts, and the risks found up front."],
     ["skill","build-run","Code that looks finished often fails on real input.","Builds toward the plan in a test, run, fix loop until real evidence proves it, and stops after six failed tries."],
     ["skill","build-review","The builder of a piece is the worst judge of it.","A separate checker proves every item, runs quality and security checks, then quizzes me on what was built."],
     ["skill","build-ship","Things that work locally break in the place they actually run.","Puts the build where it lives, runs it once for real, secret-checks the commit and saves the decisions."],
-    ["skill","personal-os-starter","People asking how to use AI well had no simple way to set up their own working system.","A shareable starter that sets up a personal AI operating system: memory, a voice, and an agent that explains itself to the new user."],
+    ["skill","personal-os-starter","People asking how to use AI well had no simple way to set up their own working system.","A shareable kit that sets up a personal AI system for someone else: memory, a voice, a session-start hook and an optional meeting-notes connector, in Hebrew by default. Tested by an independent checker on fresh setups."],
     ["skill","apply","Each job application took hours of rewriting, and claims drifted from the facts.","One request builds the full kit: fit score, form answers, cover letter and outreach note, every claim checked against sources."],
     ["skill","interview-prep","Interview prep was scattered across notes and started too late.","One prep page per interview with the company brief, tailored answers and questions, plus practice with an agent as the interviewer."],
     ["skill","career-copy","The same wording mistakes kept coming back in every career draft.","Checks every career draft against a written rule set before it is shown, and adds each new correction as a rule."],
@@ -111,6 +111,7 @@ header.nav{border-bottom:1px solid var(--line)}
     ["skill","routing-table","With many automations, it was unclear what feeds into what.","One map of what each automation does and where its output goes."],
     ["agent","upgrade-scout","New tools appear every week and checking them by hand doesn't scale.","Reads what changed in the field and proposes up to three upgrades, each waiting for approval."],
     ["agent","upgrade-builder","Approved upgrades sat unbuilt.","Builds an approved upgrade on its own, tests it and reports how to use it and how to undo it."],
+    ["agent","beforeyougo-team","Keeping BeforeYouGo improving took more hours than one person has.","A lead agent and six specialists in the cloud (design, security, bug fixes, tests, ideas, features). They share one rule file and every product decision, work only through pull requests, and I decide what gets merged."],
     ["agent","proof-of-work","Saying something is finished is not the same as finishing it.","Checks every 'I finished X' against real evidence in the files before it counts."],
     ["automation","whatsapp-brief","The day started without a clear top priority.","Sends the top three for today as one WhatsApp message every morning."],
     ["automation","morning-brief","Email, calendar and open tasks took too long to piece together each morning.","A three-minute brief of what matters today from email, calendar and what's on deck."],
@@ -128,6 +129,7 @@ header.nav{border-bottom:1px solid var(--line)}
     ["script","roadmap.py","The roadmap page went stale after each finished topic.","Rebuilds the study roadmap page and marks topics done."],
     ["script","pack.py","Study sources can accidentally include private files.","Bundles study sources and skips anything private or secret."],
     ["script","consolidate.py","Moving project folders by hand broke links.","Finds scattered project folders and moves them safely."],
+    ["script","sync-byg-brain.py","Cloud agents needed every product decision, but none of my personal notes.","Mirrors the product decision pages to a private repository for the agent team, and blocks the push on any personal or secret line."],
     ["script","send-whatsapp.ps1","The morning message needed a reliable sender.","Sends the morning WhatsApp message from the scheduled job."]
   ];
   var kinds=[["all","All"],["app","Apps"],["skill","Skills"],["agent","Agents"],["automation","Automations"],["hook","Hooks"],["script","Scripts"]];
